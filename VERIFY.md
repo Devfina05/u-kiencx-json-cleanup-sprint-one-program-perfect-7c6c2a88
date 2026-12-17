@@ -1,4 +1,8 @@
 # Verify
 
-Run `python3 -P -s main.py`; it writes the entry deterministically.
-main.py sha256 at entry commit: `ba4772a282d8c20b530e7835fc23698c046623f2540691574d1bf7fa61bba0db` (unchanged by this commit).
+Run `python3 -P -s main.py`; it writes the 909-character entry
+deterministically to `/output/entry.txt` (or `$OUTPUT_PATH`).
+Checked as both CommonJS and ESM: first record per id wins,
+negatives and large safe integers sort numerically, empty
+input stays `[]`, and stdout is exactly the JSON array.
+main.py sha256: `5451a9ebdbfe8b87129f4522b160a2be56e47e35ca10f461b860d229535ac4d7`
